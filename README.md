@@ -1,6 +1,6 @@
 # node-sqlite3 with ARMv7 and CentOS 7 support
 
-Mainly used for my another project - [Uptime Kuma](https://github.com/louislam/uptime-kuma)
+Mainly used for my another project - [Uptime Kuma](https://github.com/aknibircse/uptime-kuma)
 
 ## What is the different between TryGhost/node-sqlite3?
 
@@ -18,11 +18,11 @@ PS: No electron supports
 ## How to use
 
 ```
-npm install @louislam/sqlite3
+npm install @aknibircse/sqlite3
 npm remove sqlite3
 ```
 
-Replace require("@louislam/sqlite") in your source code
+Replace require("@aknibircse/sqlite") in your source code
 
 ## Documentation
 
