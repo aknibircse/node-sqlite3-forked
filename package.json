@@ -47,17 +47,17 @@
     "url": "git://github.com/louislam/node-sqlite3.git"
   },
   "dependencies": {
-    "@mapbox/node-pre-gyp": "^1.0.0",
+    "@mapbox/node-pre-gyp": "^2.0.3",
     "node-addon-api": "^4.2.0",
-    "tar": "^6.1.11"
+    "tar": "^7.5.9"
   },
   "devDependencies": {
-    "eslint": "6.8.0",
+    "eslint": "10.0.0",
     "mocha": "7.2.0",
     "node-pre-gyp-github": "1.4.4"
   },
   "peerDependencies": {
-    "node-gyp": "8.x"
+    "node-gyp": "12.x"
   },
   "peerDependenciesMeta": {
     "node-gyp": {
@@ -65,7 +65,7 @@
     }
   },
   "optionalDependencies": {
-    "node-gyp": "8.x"
+    "node-gyp": "12.x"
   },
   "scripts": {
     "build": "node-pre-gyp build",
